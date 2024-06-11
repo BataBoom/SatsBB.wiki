@@ -20,3 +20,5 @@ if ($result->status && isset($result->invoice_url)) {
     header("Location: $result->invoice_url");
 }
 ```
+
+Visit the URL and select a payment method. Only after a payment method is selected will it appear under invoices in the admin panel. 

@@ -24,5 +24,5 @@ Add a site in the admin panel, _ensure the site has a valid callback URL accepti
 
 Copy the Site API key then proceed to [Create Invoice](https://github.com/BataBoom/SatsBB/wiki/Create-Invoice)
 
-[Set Cron](https://github.com/BataBoom/SatsBB/wiki/Cron)
+Finally don't forget to [Set Cron](https://github.com/BataBoom/SatsBB/wiki/Cron)
 

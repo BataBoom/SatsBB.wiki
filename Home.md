@@ -13,7 +13,7 @@ php artisan db:seed
 define a Bitcoin and/or Litecoin RPC Login in .env then run 
 
 ```
-/usr/bin/php8.2 artisan config:clear
+php artisan config:clear
 ```
 
 - http://yourdomain.com/admin/payments
